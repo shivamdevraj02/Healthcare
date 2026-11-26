@@ -1,4 +1,4 @@
-# 🏥 SwasthSetu - Smart Healthcare Platform
+
 
 <p align="center">
   <img src="./frontend/public/icon.png" width="150" alt="SwasthSetu Logo"/>
@@ -28,20 +28,21 @@ SwasthSetu is an AI-powered Healthcare Management Platform that connects Patient
 
 The system provides:
 
-- 🩺 Online Doctor Consultation
-- 🎥 Video Consultation
-- 🤖 AI Healthcare Chatbot
-- 💊 Medicine Reminder
-- 📅 Appointment Booking
-- 📄 Digital Prescription
-- ❤️ Health Record Management
-- 🔔 Real-Time Notifications
+-  Online Doctor Consultation
+-  Video Consultation
+-  AI Healthcare Chatbot
+-  Medicine Reminder
+-  Appointment Booking
+-  Digital Prescription
+-  Health Record Management
+-  Real-Time Notifications
+-  All in one work facility
 
 ---
 
 # ✨ Features
 
-## 👤 Patient
+##  Patient
 
 - Register & Login
 - Dashboard
@@ -55,9 +56,10 @@ The system provides:
 - Notifications
 - Profile Management
 
+
 ---
 
-## 👨‍⚕️ Doctor
+##  Doctor
 
 - Doctor Registration
 - Admin Approval
@@ -66,6 +68,7 @@ The system provides:
 - Appointment Management
 - Prescription Management
 - Video Consultation
+
 
 ---
 
@@ -118,6 +121,7 @@ The system provides:
 - Axios
 - CSS3
 - Socket.IO Client
+- GSAP
 
 ---
 
@@ -132,7 +136,7 @@ The system provides:
 - Socket.IO
 - Node Cron
 - Nodemailer
-- Google Gemini API
+
 
 ---
 
@@ -207,7 +211,7 @@ Healthcare/
 
 ---
 
-## 👨‍💼 Admin Dashboard
+## 👨‍💼 Admin Dashboard:-
 
 <p align="center">
 <img width="1899" height="925" alt="image" src="E:\healthcare\admin.png" />
@@ -253,7 +257,7 @@ npm run dev
 
 ---
 
-# 🔑 Environment Variables
+# 🔑 Environment Variables:-
 
 ## Backend (.env)
 
@@ -293,7 +297,7 @@ VITE_ZEGO_SERVER_SECRET=YOUR_SERVER_SECRET
 
 ---
 
-# 🚀 Deployment
+# 🚀 Deployment:-
 
 ## Backend
 
@@ -305,7 +309,7 @@ VITE_ZEGO_SERVER_SECRET=YOUR_SERVER_SECRET
 
 ---
 
-# 🚀 Future Scope
+# 🚀 Future Scope:-
 
 
 - Online Pharmacy
@@ -315,10 +319,11 @@ VITE_ZEGO_SERVER_SECRET=YOUR_SERVER_SECRET
 - Mobile Application
 - Wearable Device Integration
 - Multi-language Support
+- Medical Camp Feature
 
 ---
 
-# 🤝 Contributing
+# 🤝 Contributing:-
 
 Contributions are welcome!
 
@@ -346,7 +351,7 @@ git push origin feature-name
 
 ---
 
-# ⭐ Support
+# ⭐ Support:-
 
 If you found this project useful,
 
@@ -356,9 +361,7 @@ It motivates us to build more amazing projects.
 
 
 ---
+---
 
-<p align="center">
 
-Made with ❤️ using React, Node.js, MongoDB & AI
 
-</p>
