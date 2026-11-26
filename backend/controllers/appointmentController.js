@@ -49,7 +49,30 @@ exports.bookAppointment = async (req, res) => {
       await createNotification(
         req.user._id,
         "Appointment Confirmed",
-        `Your appointment with Dr. ${appointment.doctor.name} on ${new Date(date).toLocaleDateString()} at ${time} has been booked successfully.`,
+        `
+        We are pleased to inform you that your appointment has been successfully confirmed!
+
+        📅 Appointment Details:
+        --------------------------------------
+        Doctor: Dr. ${appointment.doctor.name}
+        Specialization: ${appointment.doctor.specialization || "General Physician"}
+        Date: ${new Date(date).toLocaleDateString()}
+        Time: ${time}
+        Type: ${type === 'video' ? 'Video Consultation 📹' : 'In-Person Visit 🏥'}
+        
+        ${type === 'video' ? `🔗 Video Consultation Instructions:
+        --------------------------------------
+        Your Secure Video Room ID is: sw${appointment._id.toString().slice(-3)}
+
+        Please log in to your SwasthSetu Patient Portal 5 minutes before your scheduled time. Navigate to "Treat Disease" -> "Video Consultation", and enter your Room ID to join the call.` : `📍 Clinic Instructions:
+        --------------------------------------
+        Please arrive at the clinic 10 minutes before your scheduled appointment time.`}
+
+        If you need to cancel or reschedule, please do so via your Patient Dashboard.
+
+        Wishing you good health,
+        The SwasthSetu Team
+        support@swasthsetu.app`,
         "appointment",
         appointment._id
       );

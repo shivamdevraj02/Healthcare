@@ -183,7 +183,7 @@ Healthcare/
 ## 🏠 Landing Page
 
 <p align="center">
-<img width="1900" height="931" alt="image" src="https://github.com/user-attachments/assets/1b624efb-8c99-4f2b-ab27-1dee4127cf4c" />
+<img width="1900" height="931" alt="image" src="Screenshot 2026-08-08 013029.png" />
 
 </p>
 
@@ -192,7 +192,7 @@ Healthcare/
 ## 👤 Patient Dashboard
 
 <p align="center">
-<img width="1890" height="928" alt="image" src="https://github.com/user-attachments/assets/1ac8b13a-8c57-459a-9811-19c4d4fbe387" />
+<img width="1890" height="928" alt="image" src="E:\healthcare\patient.png" />
 
 </p>
 
@@ -201,7 +201,7 @@ Healthcare/
 ## 👨‍⚕️ Doctor Dashboard
 
 <p align="center">
-<img width="1892" height="930" alt="image" src="https://github.com/user-attachments/assets/43c80154-5675-4f66-8290-899301f9744f" />
+<img width="1892" height="930" alt="image" src="D:\screenshot\Screenshots\Screenshot 2026-08-08 021607.png" />
 
 </p>
 
@@ -210,7 +210,7 @@ Healthcare/
 ## 👨‍💼 Admin Dashboard
 
 <p align="center">
-<img width="1899" height="925" alt="image" src="https://github.com/user-attachments/assets/b5091ce4-54fa-4f58-8cac-bf66d6e563ee" />
+<img width="1899" height="925" alt="image" src="E:\healthcare\admin.png" />
 
 </p>
 
